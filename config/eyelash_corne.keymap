@@ -366,6 +366,18 @@
             key-positions = <23 24>;
             layers = <11>;
         };
+
+        Combo_N {
+            bindings = <&kp N>;
+            key-positions = <18 33>;
+            layers = <0 11>;
+        };
+
+        Combo_B {
+            bindings = <&kp B>;
+            key-positions = <36 22>;
+            layers = <0 11>;
+        };
     };
 
     keymap {
