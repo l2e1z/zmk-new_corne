@@ -769,3 +769,9 @@ combos:
 - p: [23, 24]
   k: LANG1
   l: [MacDefault]
+- p: [18, 33]
+  k: N
+  l: [QWERTY, MacDefault]
+- p: [36, 22]
+  k: B
+  l: [QWERTY, MacDefault]
