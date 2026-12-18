@@ -378,6 +378,18 @@
             key-positions = <36 22>;
             layers = <0 11>;
         };
+
+        Combo_Y {
+            bindings = <&kp Y>;
+            key-positions = <18 5>;
+            layers = <0 11>;
+        };
+
+        Combo_T {
+            bindings = <&kp T>;
+            key-positions = <7 22>;
+            layers = <0 11>;
+        };
     };
 
     keymap {
