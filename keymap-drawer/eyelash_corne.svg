@@ -654,6 +654,14 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="658" y="112" width="28" height="26" class="combo"/>
 <text x="672" y="125" class="combo tap">B</text>
 </g>
+<g class="combo combopos-12">
+<rect rx="6" ry="6" x="294" y="56" width="28" height="26" class="combo"/>
+<text x="308" y="69" class="combo tap">Y</text>
+</g>
+<g class="combo combopos-13">
+<rect rx="6" ry="6" x="658" y="56" width="28" height="26" class="combo"/>
+<text x="672" y="69" class="combo tap">T</text>
+</g>
 </g>
 </g>
 <g transform="translate(40, 318)" class="layer-MOVE">
@@ -3800,6 +3808,14 @@ rect.held, rect.combo.held {
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="658" y="112" width="28" height="26" class="combo"/>
 <text x="672" y="125" class="combo tap">B</text>
+</g>
+<g class="combo combopos-7">
+<rect rx="6" ry="6" x="294" y="56" width="28" height="26" class="combo"/>
+<text x="308" y="69" class="combo tap">Y</text>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="658" y="56" width="28" height="26" class="combo"/>
+<text x="672" y="69" class="combo tap">T</text>
 </g>
 </g>
 </g>

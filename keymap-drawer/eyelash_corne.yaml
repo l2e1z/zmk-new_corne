@@ -775,3 +775,9 @@ combos:
 - p: [36, 22]
   k: B
   l: [QWERTY, MacDefault]
+- p: [18, 5]
+  k: Y
+  l: [QWERTY, MacDefault]
+- p: [7, 22]
+  k: T
+  l: [QWERTY, MacDefault]
